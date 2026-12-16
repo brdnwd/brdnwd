@@ -1,5 +1,5 @@
 <!-- GREETING:START -->
-# Hi 👋, Hope you're having a good day
+# Hey 👋, Thanks for checking out my profile
 <!-- GREETING:END -->
 
 - 🧑 IT major with 6+ years of self-taught programming experience
@@ -116,7 +116,7 @@ _[➔ More posts](https://dev.to/brdnwd)_
 <!-- REFRESH:START -->
 This README file is generated every 3 hours!
 <br>
-Last refresh: Tuesday, 15 December, 23:59 CST
+Last refresh: Wednesday, 16 December, 11:20 CST
 <!-- REFRESH:END -->
 
 <br>
